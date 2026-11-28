@@ -35,3 +35,28 @@ def call_llm(prompt: str) -> str:
     )
 
     return response.choices[0].message.content or ""
+
+##################   AsyncOpenAI  ########################
+
+from openai import AsyncOpenAI
+
+async_client = AsyncOpenAI(
+    api_key=API_KEY,
+    base_url="https://openrouter.ai/api/v1",
+    timeout=30.0,
+    max_retries=1,
+)
+
+async def async_call_llm(prompt: str) -> str:
+
+    response = await async_client.chat.completions.create(
+        model=MODEL,
+        messages=[
+            {
+                "role": "user",
+                "content": prompt,
+            }
+        ],
+    )
+
+    return response.choices[0].message.content or ""

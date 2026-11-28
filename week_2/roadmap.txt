@@ -1,4 +1,10 @@
 
--feedback retry
--workflow
--routing
+- Feedback Retry
+- Workflow
+- Validation & Evaluation
+- Prompt Chaining
+- Routing
+- Parallelization Workflow(Sectioning-Voting): Sentiment Analysis - Category Detection - Priority Detection
+-
+-
+-
