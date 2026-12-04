@@ -5,6 +5,6 @@
 - Prompt Chaining
 - Routing
 - Parallelization Workflow(Sectioning-Voting): Sentiment Analysis - Category Detection - Priority Detection
--
--
+- Tool Calling
+- Agent Loop (ReAct - Reasoning and Acting)
 -
